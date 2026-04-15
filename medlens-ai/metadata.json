@@ -1,0 +1,6 @@
+{
+  "name": "MedLens AI",
+  "description": "An intelligent medical report interpreter that simplifies complex lab results and provides personalized health insights.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
